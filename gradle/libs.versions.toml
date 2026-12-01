@@ -11,7 +11,7 @@ kotlinSerializationJson = "1.9.0"
 kotlinSerializationPlugin = "2.3.0"
 
 # Compose
-composeMultiplatform = "1.10.0"
+composeMultiplatform = "1.12.2"
 composeMaterial3 = "1.9.0"
 composeCompiler = "2.3.0"
 
