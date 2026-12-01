@@ -62,7 +62,7 @@ googleServices = "4.4.2"
 junit = "4.13.2"
 junitBom = "5.14.4"
 cucumber = "7.34.9"
-appiumJavaClient = "10.1.1"
+appiumJavaClient = "11.0.0"
 
 # Code quality
 detekt = "1.23.8"
