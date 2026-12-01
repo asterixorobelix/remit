@@ -26,11 +26,11 @@ androidx-appcompat = "1.7.1"
 androidx-constraintlayout = "2.2.1"
 androidx-core = "1.16.0"
 androidx-espresso = "3.6.1"
-androidx-lifecycle = "2.9.6"
+androidx-lifecycle = "2.11.0"
 androidx-testExt = "1.2.1"
 androidx-testCore = "1.6.1"
 profileInstaller = "1.4.1"
-androidx-navigation = "2.9.1"
+androidx-navigation = "2.10.0"
 androidx-benchmark = "1.5.0"
 # 1.3.x ships iOS klibs built with Kotlin 2.4; move up with the Kotlin version.
 androidx-datastore = "1.2.1"
@@ -38,25 +38,25 @@ androidx-uiautomator = "2.4.0"
 coreSplashscreen = "1.0.1"
 
 # Material
-material = "1.13.0"
+material = "1.14.0"
 materialIconsExtended = "1.7.3"
 
 # DI
-koinVersion = "4.1.1"
+koinVersion = "4.2.2"
 
 # Database
-sqlDelight = "2.3.2"
+sqlDelight = "2.4.1"
 
 # Networking
-coil = "3.4.0"
+coil = "3.6.3"
 
 # Google Play
 playReview = "2.0.2"
 
 # Firebase
 firebaseBom = "33.15.0"
-firebaseCrashlyticsGradle = "3.0.4"
-googleServices = "4.4.2"
+firebaseCrashlyticsGradle = "3.0.8"
+googleServices = "4.6.0"
 
 # Testing
 junit = "4.13.2"
@@ -67,16 +67,16 @@ appiumJavaClient = "10.1.1"
 # Code quality
 detekt = "1.23.8"
 # compose-rules 0.4.x is the line built for detekt 1.23.x (0.5+ needs detekt 2).
-composeRules = "0.4.23"
+composeRules = "0.6.8"
 ktlintGradle = "14.2.0"
 # ktlint itself; keep a local CLI (brew install ktlint) on the same version for the agent edit hook.
 ktlint = "1.8.0"
 kover = "0.9.11"
-roborazzi = "1.76.0"
+roborazzi = "1.79.0"
 
 # Backend-specific
-logback = "1.6.4"
-firebaseAdmin = "9.9.0"
+logback = "1.6.8"
+firebaseAdmin = "9.12.0"
 
 [libraries]
 # Kotlin
