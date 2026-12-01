@@ -1,7 +1,7 @@
 [versions]
 # Shared versions - bump here to update both backend and mobile
 kotlin = "2.3.0"
-ktor = "3.3.3"
+ktor = "3.6.1"
 
 # Kotlin ecosystem
 kotlinxCoroutines = "1.10.2"
