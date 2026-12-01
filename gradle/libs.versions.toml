@@ -1,19 +1,19 @@
 [versions]
 # Shared versions - bump here to update both backend and mobile
-kotlin = "2.3.0"
+kotlin = "2.4.21"
 ktor = "3.3.3"
 
 # Kotlin ecosystem
-kotlinxCoroutines = "1.10.2"
-kotlinxDatetime = "0.7.1-0.6.x-compat"
+kotlinxCoroutines = "1.11.0"
+kotlinxDatetime = "0.8.0-0.6.x-compat"
 kotlinxSerialization = "2.3.0"
-kotlinSerializationJson = "1.9.0"
-kotlinSerializationPlugin = "2.3.0"
+kotlinSerializationJson = "1.13.0"
+kotlinSerializationPlugin = "2.4.21"
 
 # Compose
 composeMultiplatform = "1.10.0"
 composeMaterial3 = "1.9.0"
-composeCompiler = "2.3.0"
+composeCompiler = "2.4.21"
 
 # Android
 agp = "9.1.0"
